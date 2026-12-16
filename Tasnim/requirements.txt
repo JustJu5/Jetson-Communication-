@@ -1,0 +1,6 @@
+paho-mqtt
+supervision==0.25.0
+numpy
+opencv-python
+matplotlib==3.10.9
+scikit-learn
